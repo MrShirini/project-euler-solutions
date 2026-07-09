@@ -16,5 +16,4 @@ wheels/
 # Caches, test, and lockfiles
 .mypy_cache/
 .pytest_cache/
-uv.lock
 .DS_Store
